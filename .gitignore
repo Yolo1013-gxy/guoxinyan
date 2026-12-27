@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.resume_render/
+.resume_unpacked/
+.resume_source.zip
+*.log
+.pnpm-store/
+tmp/pdf-preview/
+tmp/
